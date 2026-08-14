@@ -1,3 +1,5 @@
+
+
 # Collab Editor
 
 [![codecov](https://codecov.io/gh/BaffinLee/colla-editor/branch/main/graph/badge.svg?token=FboFvXhrVG)](https://codecov.io/gh/BaffinLee/colla-editor)
@@ -41,10 +43,10 @@ cd server && yarn install
 ## Run the app
 
 ```bash
-# build frontend asserts
+# build frontend assets
 yarn build
 
-# start backend server and host frontend asserts
+# start backend server and host frontend assets
 # http://localhost:3123
 yarn start
 ```
